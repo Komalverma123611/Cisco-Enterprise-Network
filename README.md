@@ -33,4 +33,12 @@ Designed an enterprise network for four departments.
 To implement a segmented enterprise network with DHCP and inter-VLAN communication.
 
 ## Project Status
-Configuration and connectivity testing in progress.
+Project Status: Successfully Configured and Tested
+
+Features:
+- VLAN 10, 20, 30 and 40
+- Inter-VLAN Routing
+- DHCP Configuration
+- 802.1Q Trunking
+- Department-wise Network Segmentation
+- Connectivity Testing
