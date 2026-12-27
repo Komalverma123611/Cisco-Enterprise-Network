@@ -1,0 +1,21 @@
+enable
+configure terminal
+
+vlan 30
+ name IT
+exit
+
+interface range fa0/1 - 2
+ switchport mode access
+ switchport access vlan 30
+ no shutdown
+exit
+
+interface fa0/3
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40
+ no shutdown
+exit
+
+end
+write memory
